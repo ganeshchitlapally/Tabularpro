@@ -4,10 +4,6 @@ High‑performance tabular ML with **LightGBM/XGBoost/CatBoost** base models +
 `StackingClassifier` meta‑learner, **Optuna** tuning, **SHAP** explainability,
 and a **FastAPI** prediction endpoint. Docker‑ready.
 
-## Why this is hire‑signal
-- Shows pragmatic tabular excellence with solid MLOps hooks.
-- Clear EDA → feature engineering → tuning → calibration → model card.
-- Balanced accuracy/AUC with interpretability (SHAP).
 
 ## Quickstart
 1) Download a dataset (choose one):
@@ -47,7 +43,3 @@ TabularPro/
   Dockerfile
   README.md
 ```
-
-## Resume Bullets
-- Built **stacked ensemble** (LightGBM/XGBoost/CatBoost) with Optuna tuning and SHAP explanations; delivered FastAPI scoring service and Docker image.
-- Designed reproducible training with fixed splits, calibration, model persistence, and **model card** JSON; achieved strong AUC/PR on Telco/LendingClub datasets.
